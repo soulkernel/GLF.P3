@@ -1,0 +1,141 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title data-en="Product 3 | Galápagos Life Fund">Producto 3 | Galápagos Life Fund</title><style>:root{color-scheme:light;--ink:#173b43;--muted:#435d70;--navy:#0e293e;--teal:#065f46;--mist:#f3f7f8;--line:#dce6e8;--white:#fff;font-family:"Segoe UI",Arial,sans-serif}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--mist);line-height:1.55}
+a{color:var(--teal)}a:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid #bc681d;outline-offset:4px}
+.skip{position:absolute;left:1rem;top:-10rem;padding:.6rem 1rem;background:white;color:var(--navy);z-index:4}.skip:focus{top:1rem}
+.hero{background:linear-gradient(110deg,#064e3b,#115e59 55%,#164e63);color:#fff;border-bottom:5px solid #319989}
+.hero-inner{max-width:1200px;margin:auto;padding:1.5rem clamp(1rem,4vw,3.4rem) 1.55rem}
+.brand{display:inline-flex;align-items:center;gap:.55rem;margin:0;font-size:.83rem;font-weight:700;letter-spacing:.05em;color:#c6f0e6}
+.brand{text-decoration:none}
+.brand:hover{text-decoration:underline}
+.brand::before{content:"";display:inline-block;width:.76rem;height:.76rem;border:2px solid #79d5bc;border-radius:4px}
+.hero h1{font-size:clamp(1.62rem,2.7vw,2.05rem);line-height:1.16;font-weight:650;letter-spacing:-.02em;margin:.55rem 0 .23rem}
+.hero .subtitle{margin:0 0 .38rem;max-width:790px;font-size:clamp(1.02rem,1.65vw,1.31rem);line-height:1.35;font-weight:600;color:#fff}
+.hero .lead{max-width:780px;font-size:.97rem;color:#e0f2ef;margin:0}
+.hero-links{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:.9rem}.hero-links a{color:#fff;text-decoration:none;border:1px solid #78a5a8;border-radius:7px;padding:.6rem .85rem;font-size:.88rem;font-weight:700}
+.hero-links a:hover{background:#ffffff26}.hero-links a:first-child{background:#e4f6f0;border-color:#e4f6f0;color:#123a3c}
+.primary,.secondary{font-size:.79rem;font-weight:700;white-space:nowrap;text-decoration:none;padding:.34rem .55rem;border-radius:6px;border:1px solid #bcd4d4}
+.primary{background:var(--teal);color:white;border-color:var(--teal)}.primary:hover{background:#07574f}.secondary:hover{background:#e6f4f0}
+.site-footer{max-width:1200px;margin:auto;padding:0 clamp(1rem,4vw,3.4rem) 2rem;color:var(--muted);font-size:.86rem}
+.site-footer p{margin:0;border-top:1px solid var(--line);padding-top:1rem}
+button:focus-visible,[tabindex="0"]:focus-visible{outline:3px solid #d39313;outline-offset:3px}
+
+[hidden]{display:none!important}
+.page-content{max-width:1200px;margin:auto;padding:1.5rem clamp(1rem,4vw,3.4rem) 2.4rem}
+.panel{background:white;border:1px solid var(--line);border-radius:12px;padding:clamp(.9rem,2.3vw,1.35rem);min-width:0}
+.panel + .panel{margin-top:.9rem}
+.panel h2{font-size:1.24rem;line-height:1.25;margin:0 0 .35rem;font-weight:650}
+.panel h3{font-size:1.02rem;margin:1rem 0 .4rem}
+.panel p{margin:.35rem 0 .65rem}
+.panel p:last-child{margin-bottom:0}
+.panel-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.85rem}
+.panel-grid .panel{display:flex;flex-direction:column;align-items:flex-start;margin:0}
+.panel-grid .panel p{flex:1}
+.panel .primary,.panel .secondary{display:inline-block;font-family:inherit;cursor:pointer}
+.panel .primary{padding:.48rem .75rem}
+.panel a{overflow-wrap:anywhere}
+.note,.file-meta{font-size:.86rem;color:var(--muted)}
+.file-list{list-style:none;padding:0;margin:.65rem 0 0}
+.file-row{display:flex;align-items:center;justify-content:space-between;gap:.65rem;padding:.55rem .1rem;border-top:1px solid var(--line)}
+.file-row strong{font-size:.96rem}
+.file-meta{display:block;font-variant-numeric:tabular-nums}
+.file-row .secondary{flex-shrink:0;min-height:2rem;display:inline-flex;align-items:center}
+.form-label{display:block;font-size:.92rem;font-weight:650;margin:.6rem 0 .28rem}
+.input-row{display:flex;gap:.5rem;align-items:stretch;max-width:34rem}
+.input-row input{min-width:0;flex:1;border:1px solid #a6c0c6;border-radius:7px;padding:.47rem .55rem;color:var(--ink);font:inherit}
+.result-count,.status{font-size:.88rem;color:var(--muted)}
+.status{border-left:3px solid #359b88;background:#edf6f4;padding:.48rem .65rem}
+#certificados,#buscar{scroll-margin-top:.9rem}
+@media(max-width:930px){.hero-inner{padding-top:1.35rem;padding-bottom:1.55rem}}
+@media(max-width:710px){.panel-grid{grid-template-columns:1fr}}
+@media(max-width:550px){.hero-links a{font-size:.78rem}}
+
+.hero-top{display:flex;justify-content:space-between;align-items:center;gap:.6rem}
+.language-picker{display:flex;gap:.25rem;flex-shrink:0}
+.language-picker button{min-width:2.15rem;min-height:2rem;padding:.23rem .42rem;border:1px solid #a0c2c0;border-radius:6px;color:#fff;background:transparent;font:inherit;font-size:.8rem;font-weight:650;cursor:pointer}
+.language-picker button[aria-pressed="true"]{background:#e4f6f0;border-color:#e4f6f0;color:#123a3c}
+.language-picker button:hover:not([aria-pressed="true"]){background:#ffffff26}
+
+
+.layout{display:grid;grid-template-columns:minmax(205px,240px) minmax(0,1fr);gap:1.7rem;max-width:1200px;margin:auto;padding:1.65rem clamp(1rem,4vw,3.4rem) 3rem}
+.sidebar{align-self:start;position:sticky;top:1rem;background:white;border:1px solid var(--line);border-radius:12px;padding:1.05rem}
+.sidebar h2{font-size:.95rem;margin:0 0 .6rem}.sidebar ol{list-style:none;padding:0;margin:0}.sidebar li{margin:.08rem 0}
+.sidebar a{display:flex;gap:.62rem;align-items:baseline;text-decoration:none;color:var(--ink);font-size:.9rem;padding:.36rem;border-radius:6px}
+.sidebar a:hover{background:var(--mist);color:var(--teal)}.sidebar a > span:first-child{font-variant-numeric:tabular-nums;color:var(--teal);font-weight:700}
+.main-content{min-width:0}.filter{display:flex;align-items:center;gap:.55rem;flex-wrap:wrap;padding:.8rem 1rem;background:#e4eeef;border-radius:10px;margin-bottom:1rem}
+.filter label{font-weight:700;font-size:.9rem}.filter input{color:var(--ink);background:white;border:1px solid #a6c0c6;border-radius:6px;min-width:10rem;padding:.52rem .62rem;font:inherit;flex:1}
+.filter-status{font-size:.82rem;color:var(--muted);min-width:7rem}
+.card{background:white;border:1px solid var(--line);border-radius:13px;padding:clamp(.95rem,2.5vw,1.35rem);margin-bottom:.88rem;scroll-margin-top:1rem;box-shadow:0 2px 8px #25465d0a}
+.card:target{outline:2px solid #359b88;outline-offset:1px}.card header{display:flex;align-items:flex-start;gap:.82rem}
+.code{display:grid;place-items:center;width:2.45rem;height:2.45rem;flex-shrink:0;border-radius:9px;background:#e2f2ed;color:#065e54;font-weight:800;font-variant-numeric:tabular-nums}
+.card h2{font-size:clamp(1.18rem,2vw,1.48rem);line-height:1.2;letter-spacing:-.025em;margin:.02rem 0 .3rem}
+.card header p{margin:0;color:var(--muted);font-size:.92rem}
+.docs,.annexes{list-style:none;padding:0;margin:.83rem 0 0}.document{padding:.7rem 0;border-top:1px solid var(--line);display:grid;grid-template-columns:minmax(9rem,1fr) auto;gap:.5rem;align-items:center}
+.doc-title{font-weight:650;font-size:.95rem}.actions,.support{display:flex;gap:.36rem;flex-wrap:wrap;align-items:center}
+details{border-top:1px solid var(--line);padding:.58rem 0 0;color:var(--teal)}summary{cursor:pointer;font-weight:700;font-size:.88rem}
+.annexes li{display:flex;align-items:center;justify-content:space-between;gap:.55rem;padding:.45rem 0;color:var(--ink);font-size:.88rem}.annexes li+li{border-top:1px solid #edf2f4}
+.support{margin-top:.6rem}
+@media(max-width:930px){.layout{grid-template-columns:1fr;gap:1rem}.sidebar{position:static}.sidebar ol{display:flex;flex-wrap:wrap;column-gap:.62rem}.sidebar a{padding:.26rem}}
+@media(max-width:550px){.document{grid-template-columns:1fr}.filter input{min-width:100%;order:3}.filter-status{margin-left:auto}.annexes li{align-items:flex-start}.actions .secondary,.actions .primary{font-size:.76rem}}
+ [hidden]{display:none!important}</style></head><body>
+<a href="#documentos" class="skip"><span data-en="Skip to documents">Saltar a los documentos</span></a>
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-top">
+      <p class="brand">GALÁPAGOS LIFE FUND · GLF</p>
+      <div class="language-picker" role="group" aria-label="Idioma" data-en-aria-label="Language" hidden>
+        <button type="button" data-language="es" lang="es" aria-label="Español" aria-pressed="true">ES</button>
+        <button type="button" data-language="en" lang="en" aria-label="English" aria-pressed="false">EN</button>
+      </div>
+    </div>
+    <h1><span data-en="Product 3">Producto 3</span></h1><p class="subtitle"><span data-en="Infrastructure, cybersecurity and functional prototypes plan">Plan de infraestructura, ciberseguridad y prototipos funcionales</span></p><nav class="hero-links"><a href="#seccion-0" class="" ><span data-en="View consolidated report">Consultar consolidado</span></a><a href="https://github.com/soulkernel/GLF.P3/archive/refs/heads/main.zip" class="" ><span data-en="Download ZIP package">Descargar paquete ZIP</span></a><a href="https://soulkernel.github.io/GLF.P1/" class="" ><span data-en="View Product 1">Consultar Producto 1</span></a><a href="https://soulkernel.github.io/GLF.P2/" class="" ><span data-en="View Product 2">Consultar Producto 2</span></a></nav></div></header><div class="layout"><nav class="sidebar"><h2><span data-en="Contents">Contenido</span></h2><ol><li><a href="#seccion-0"><span>P3</span><span data-en="Consolidated report">Consolidado</span></a></li><li><a href="#seccion-1"><span>01</span><span data-en="Equipment and support">Equipamiento y soporte</span></a></li><li><a href="#seccion-2"><span>02</span><span data-en="Cybersecurity">Ciberseguridad</span></a></li><li><a href="#seccion-3"><span>03</span><span data-en="Backups and continuity">Respaldos y continuidad</span></a></li><li><a href="#seccion-4"><span>04</span><span data-en="Procurement">Adquisiciones</span></a></li><li><a href="#seccion-5"><span>05</span><span data-en="Procedures manual">Manual de procedimientos</span></a></li><li><a href="#seccion-6"><span>06</span><span data-en="Prototypes">Prototipos</span></a></li></ol></nav><main class="main-content" id="documentos"><div class="filter"><label for="buscar"><span data-en="Search documents">Buscar documentos</span></label><input id="buscar" type="search" placeholder="Título, tema o archivo" data-en-placeholder="Title, topic or file"></div><section class="card" id="seccion-0"><header><span class="code">P3</span><h2><span data-en="Consolidated report">Consolidado</span></h2></header><ul class="docs"><li class="document"><span class="doc-title"><span data-en="Seven deliverables in one document">Siete entregables en un documento</span></span><div class="actions"><a href="GLF_Producto_3_Consolidado-signed.pdf" class="primary" target="_blank" rel="noopener"><span data-en="Read signed PDF">Leer PDF firmado</span></a><a href="GLF_Producto_3_Consolidado-signed.pdf" class="secondary" download><span data-en="Download PDF">Descargar PDF</span></a><a href="GLF_Producto_3_Consolidado.docx" class="secondary" download><span data-en="Editable Word">Word editable</span></a></div></li></ul></section><section class="card" id="seccion-1"><header><span class="code">01</span><h2><span data-en="Equipment and support">Equipamiento y soporte</span></h2></header><ul class="docs"><li class="document"><span class="doc-title"><span data-en="Equipment and network plan">Plan de equipamiento y red</span></span><div class="actions"><a href="01/01_Equipamiento-signed.pdf" class="primary" target="_blank" rel="noopener"><span data-en="Read signed PDF">Leer PDF firmado</span></a><a href="01/01_Equipamiento-signed.pdf" class="secondary" download><span data-en="Download PDF">Descargar PDF</span></a><a href="01/01_Equipamiento.docx" class="secondary" download><span data-en="Editable Word">Word editable</span></a></div></li><li class="document"><span class="doc-title"><span data-en="Maintenance and support at both sites">Mantenimiento y soporte de las dos sedes</span></span><div class="actions"><a href="01/Mantenimiento_y_soporte-signed.pdf" class="primary" target="_blank" rel="noopener"><span data-en="Read signed PDF">Leer PDF firmado</span></a><a href="01/Mantenimiento_y_soporte-signed.pdf" class="secondary" download><span data-en="Download PDF">Descargar PDF</span></a><a href="01/Mantenimiento_y_soporte.docx" class="secondary" download><span data-en="Editable Word">Word editable</span></a></div></li><li class="document"><span><span data-en="Inventory">Inventario</span></span><div class="actions"><a href="01/Inventario.xlsx" class="secondary" download><span data-en="Download XLSX">Descargar XLSX</span></a></div></li><li class="document"><span><span data-en="Capacity planning">Dimensionamiento</span></span><div class="actions"><a href="01/Dimensionamiento.xlsx" class="secondary" download><span data-en="Download XLSX">Descargar XLSX</span></a></div></li></ul></section><section class="card" id="seccion-2"><header><span class="code">02</span><h2><span data-en="Cybersecurity">Ciberseguridad</span></h2></header><ul class="docs"><li class="document"><span class="doc-title"><span data-en="Cybersecurity plan">Plan de ciberseguridad</span></span><div class="actions"><a href="02/02_Ciberseguridad-signed.pdf" class="primary" target="_blank" rel="noopener"><span data-en="Read signed PDF">Leer PDF firmado</span></a><a href="02/02_Ciberseguridad-signed.pdf" class="secondary" download><span data-en="Download PDF">Descargar PDF</span></a><a href="02/02_Ciberseguridad.docx" class="secondary" download><span data-en="Editable Word">Word editable</span></a></div></li></ul></section><section class="card" id="seccion-3"><header><span class="code">03</span><h2><span data-en="Backups and continuity">Respaldos y continuidad</span></h2></header><ul class="docs"><li class="document"><span class="doc-title"><span data-en="Backup and continuity policy">Política de respaldos y continuidad</span></span><div class="actions"><a href="03/03_Continuidad-signed.pdf" class="primary" target="_blank" rel="noopener"><span data-en="Read signed PDF">Leer PDF firmado</span></a><a href="03/03_Continuidad-signed.pdf" class="secondary" download><span data-en="Download PDF">Descargar PDF</span></a><a href="03/03_Continuidad.docx" class="secondary" download><span data-en="Editable Word">Word editable</span></a></div></li></ul></section><section class="card" id="seccion-4"><header><span class="code">04</span><h2><span data-en="Procurement">Adquisiciones</span></h2></header><ul class="docs"><li class="document"><span class="doc-title"><span data-en="Cost breakdown and procurement plan">Matriz valorada y plan de adquisición</span></span><div class="actions"><a href="04/04_Adquisiciones-signed.pdf" class="primary" target="_blank" rel="noopener"><span data-en="Read signed PDF">Leer PDF firmado</span></a><a href="04/04_Adquisiciones-signed.pdf" class="secondary" download><span data-en="Download PDF">Descargar PDF</span></a><a href="04/04_Adquisiciones.docx" class="secondary" download><span data-en="Editable Word">Word editable</span></a></div></li><li class="document"><span><span data-en="Budget and quotations">Presupuesto y cotización</span></span><div class="actions"><a href="04/04_Presupuesto_y_cotizacion.xlsx" class="secondary" download><span data-en="Download XLSX">Descargar XLSX</span></a></div></li><li class="document"><span><span data-en="Supplier quotation form">Formulario para proveedores</span></span><div class="actions"><a href="04/04_Formulario_para_proveedores.xlsx" class="secondary" download><span data-en="Download XLSX">Descargar XLSX</span></a></div></li></ul></section><section class="card" id="seccion-5"><header><span class="code">05</span><h2><span data-en="Procedures manual">Manual de procedimientos</span></h2></header><ul class="docs"><li class="document"><span class="doc-title"><span data-en="Preliminary procedures manual">Manual preliminar de procedimientos</span></span><div class="actions"><a href="05/05_Manual-signed.pdf" class="primary" target="_blank" rel="noopener"><span data-en="Read signed PDF">Leer PDF firmado</span></a><a href="05/05_Manual-signed.pdf" class="secondary" download><span data-en="Download PDF">Descargar PDF</span></a><a href="05/05_Manual.docx" class="secondary" download><span data-en="Editable Word">Word editable</span></a></div></li></ul></section><section class="card" id="seccion-6"><header><span class="code">06</span><h2><span data-en="Prototypes">Prototipos</span></h2></header><ul class="docs"><li class="document"><span class="doc-title"><span data-en="Functional prototypes and proof of concept">Prototipos funcionales y prueba de concepto</span></span><div class="actions"><a href="06/06_Prueba_de_concepto-signed.pdf" class="primary" target="_blank" rel="noopener"><span data-en="Read signed PDF">Leer PDF firmado</span></a><a href="06/06_Prueba_de_concepto-signed.pdf" class="secondary" download><span data-en="Download PDF">Descargar PDF</span></a><a href="06/06_Prueba_de_concepto.docx" class="secondary" download><span data-en="Editable Word">Word editable</span></a></div></li><li class="document"><span><span data-en="Word copy for transition to local hosting">Copia Word de transición al alojamiento local</span></span><div class="actions"><a href="06/06_Prueba_de_concepto_transicion_local.docx" class="secondary" download><span data-en="Download DOCX">Descargar DOCX</span></a></div></li></ul></section><p id="vacio" role="status" hidden><span data-en="No documents found.">No se encontraron documentos.</span></p></main></div><script>(() => {
+  const supported = new Set(['es', 'en']);
+  const storageKey = 'glf-p3-language';
+  const url = new URL(window.location.href);
+  const fromURL = url.searchParams.get('lang');
+  const browserLanguages = navigator.languages?.length ? navigator.languages : [navigator.language];
+  const fromBrowser = browserLanguages.map(value => value?.toLowerCase().split('-')[0]).find(value => supported.has(value));
+  let saved;
+  try { saved = localStorage.getItem(storageKey); } catch { /* The selector also works without storage. */ }
+
+  const text = [...document.querySelectorAll('[data-en]')].map(node => [node, node.textContent, node.dataset.en]);
+  const attrs = ['aria-label', 'placeholder', 'alt', 'title', 'content'].flatMap(name =>
+    [...document.querySelectorAll('[data-en-' + name + ']')].map(node =>
+      [node, name, node.getAttribute(name), node.getAttribute('data-en-' + name)]));
+  const picker = document.querySelector('.language-picker');
+  const buttons = [...picker.querySelectorAll('[data-language]')];
+
+  function apply(language) {
+    const isEnglish = language === 'en';
+    document.documentElement.lang = language;
+    for (const [node, es, en] of text) node.textContent = isEnglish ? en : es;
+    for (const [node, name, es, en] of attrs) node.setAttribute(name, isEnglish ? en : es);
+    for (const button of buttons) button.setAttribute('aria-pressed', String(button.dataset.language === language));
+    document.dispatchEvent(new Event('glf:language'));
+  }
+
+  function remember(language) {
+    try { localStorage.setItem(storageKey, language); } catch { /* Storage can be disabled. */ }
+  }
+
+  const initial = supported.has(fromURL) ? fromURL : supported.has(saved) ? saved : fromBrowser ?? 'es';
+  if (supported.has(fromURL)) remember(initial);
+  apply(initial);
+  picker.hidden = false;
+
+  for (const button of buttons) {
+    button.addEventListener('click', () => {
+      const language = button.dataset.language;
+      remember(language);
+      const current = new URL(window.location.href);
+      current.searchParams.set('lang', language);
+      try { history.replaceState(null, '', current); } catch { /* Local file URLs may restrict history. */ }
+      apply(language);
+    });
+  }
+})();
+</script><script>
+const search=document.querySelector('#buscar'), sections=[...document.querySelectorAll('.card')];
+const normalize=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+function filter(){let found=0;const query=normalize(search.value.trim());for(const section of sections){const group=section.querySelector('h2').textContent;let visible=false;for(const row of section.querySelectorAll('li')){row.hidden=!normalize(group+' '+row.textContent+' '+[...row.querySelectorAll('a')].map(a=>a.getAttribute('href')).join(' ')).includes(query);visible ||= !row.hidden}section.hidden=!visible;if(visible)found++}document.querySelector('#vacio').hidden=found>0}
+search.addEventListener('input',filter);document.addEventListener('glf:language',filter);document.querySelector('.sidebar').addEventListener('click',()=>{search.value='';filter()});
+</script></body></html>
